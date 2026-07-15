@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desi Card Pro - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-database-compat.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div id="login-card" class="panel">
+            <h1>Desi Card Pro</h1>
+            <p class="subtitle">Ultimate 4-Player Strategy Game</p>
+            <button class="btn btn-google" onclick="loginWithGoogle()">Sign in with Google</button>
+        </div>
+
+        <div id="lobby-card" class="panel hide">
+            <h2>Game Lobby</h2>
+            <p>Welcome, <span id="username-display">Player</span>!</p>
+            
+            <button class="btn btn-primary" onclick="createNewRoom()">Create New Table</button>
+            <div class="divider">─── OR ───</div>
+            
+            <input type="text" id="room-code-input" maxlength="8" placeholder="8-DIGIT CODE">
+            <button class="btn btn-secondary" onclick="joinExistingRoom()">Join Table</button>
+        </div>
+    </div>
+
+    <script src="firebase.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
